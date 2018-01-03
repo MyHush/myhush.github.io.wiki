@@ -1,4 +1,4 @@
-[Wallets](https://github.com/clamoring/myhush/wiki#get-started) [About](https://github.com/clamoring/myhush/wiki#about) [HushNG](https://github.com/clamoring/myhush/wiki#hushng) [Hushlist](https://github.com/clamoring/myhush/wiki#hushlist) [Roadmap](https://github.com/clamoring/myhush/wiki#roadmap-and-development) [Team](https://github.com/clamoring/myhush/wiki#team) Network Explorer
+[Wallets]() [About](https://github.com/clamoring/myhush/wiki#about) [HushNG]() [Hushlist]() [Roadmap]() [Team]() Network Explorer
 
 ## Zero-Knowledge Private Cryptocurrency and Messenger
 
@@ -78,6 +78,25 @@ Messages are encoded within the protocol that Hush uses (Zcash). This allows sev
 * Keys are tied to a specific send/receive address. You may create as many addresses as you like as often as you like, similar to creating email addresses.
 
 [Hushlist white paper](https://github.com/leto/hushlist/blob/master/whitepaper/protocol.pdf)
+***
+### BarterDEX
+
+BarterDEX is a cryptocurrency exchange([1](https://www.komodoplatform.com/en/technology/whitepapers/BarterDEX-Whitepaper-v0.4.pdf)) developed by [Komodo](https://www.komodoplatform.com/en), which supports HUSH and many other currencies. It allows you to exchange one cryptocurrency for another, just as you would exchange paper money in a currency exchange in an airport.  It does this using a technology called Atomic Swaps. Atomic Swaps allow buyers and sellers to perform exchanges peer to peer (P2P) rather than through a centralized exchange. In the most simple terms, it acts as a sort of escrow.
+
+Example: Bob wants to sell some HUSH and buy KMD. Alice wants to sell KMD and buy HUSH. Bob and Alice are strangers. Using BarterDEX's order-matching process, Bob and Alice can do business with each other. Bob sends his HUSH. As long as Alice sends her KMD within the agreed upon timeframe the exchange is complete. But if Alice fails to uphold her end of the agreement, Bob’s HUSH is returned to him.
+
+You can sign up on the [Komodo site](https://www.komodoplatform.com/en/technology/barterdex) to be notified when it is released.
+
+You can also monitor the [release page](https://github.com/SuperNETorg/BarterDEX/releases).
+
+There are dozens of currencies that are supported. You can find the up to date list [here](https://raw.githubusercontent.com/SuperNETorg/BarterDEX/master/assets/coins.json). 
+
+It's a very straightforward and intuitive UI. Tell it what you have to offer and what you are looking for.
+
+<img src=https://i.imgur.com/4n8ac1B.png>
+
+
+
 ***
 ### Roadmap and Development
 The following outlines the Hush development path for 2017. Bounties are available for many of the following dev tasks.
